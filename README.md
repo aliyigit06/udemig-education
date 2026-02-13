@@ -1,4 +1,4 @@
-# 🏠 Udemig Academy Website
+# 🏠 Udemig Education
 
 In this repo, a construction website was designed using HTML, CSS and Bootstrap.
 
